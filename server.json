@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.handwriting-ai/handwriting-mcp",
+  "title": "Handwriting AI",
+  "description": "Text to realistic handwriting: exclusive multilingual fonts, realism variants, photo paper & LaTeX.",
+  "websiteUrl": "https://handwriting-ai.com",
+  "repository": {
+    "url": "https://github.com/seekerlife/handwriting-ai-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://handwriting-ai.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://handwriting-ai.com/mcp"
+    }
+  ]
+}
