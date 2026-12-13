@@ -1,8 +1,8 @@
 # Handwriting AI MCP Server
 
-Official remote Model Context Protocol (MCP) server for [Handwriting AI](https://handwriting-ai.com) — a browser-based **text to handwriting** converter built around exclusive real handwriting fonts across multiple languages, built-in letterform variants and realism controls, custom photo paper, handwritten LaTeX formulas, and handwritten tables.
+Official remote Model Context Protocol (MCP) server for [Handwriting AI](https://handwriting-ai.com/en) — a browser-based **text to handwriting** converter built around exclusive real handwriting fonts across multiple languages, built-in letterform variants and realism controls, custom photo paper, handwritten LaTeX formulas, and handwritten tables.
 
-- **Website**: https://handwriting-ai.com
+- **Website**: https://handwriting-ai.com/en
 - **Text to Handwriting Converter**: https://handwriting-ai.com/text-to-handwriting-converter
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://handwriting-ai.com/mcp`
 - **MCP Registry ID**: `com.handwriting-ai/handwriting-mcp`
@@ -78,7 +78,7 @@ curl -X POST https://handwriting-ai.com/mcp \
 
 ## Links
 
-- Homepage: https://handwriting-ai.com
+- Homepage: https://handwriting-ai.com/en
 - Text to Handwriting Converter: https://handwriting-ai.com/text-to-handwriting-converter
 - Spelling Worksheet Generator: https://handwriting-ai.com/spelling-worksheet-generator
 - Personal Handwriting Font Maker (separate product): https://font.handwriting-ai.com
